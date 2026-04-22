@@ -21,4 +21,5 @@ My methodology includes collecting requirements from the customer, identifying h
 Overall, completing this project has significantly improved my knowledge base regarding the process of conducting a systems analysis/design. Additionally, it reinforced the importance of placing a strong emphasis on user-driven development and documenting every aspect of a system.
 ## Portfolio Artifacts
 [CS 255 Business Requirements Document Template.docx](https://github.com/user-attachments/files/26986283/CS.255.Business.Requirements.Document.Template.docx)
+
 [CS 255 System Design Document project 2 (2).docx](https://github.com/user-attachments/files/26986282/CS.255.System.Design.Document.project.2.2.docx)
